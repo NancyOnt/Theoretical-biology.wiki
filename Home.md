@@ -17,7 +17,7 @@ A B S T R A C T
 
 2.- There are two diferent aproximations for the study of a phenomenon: the Inductive-deductive and the deriving models through the constraining of a general theory or law of nature.
 
-![](https://www.dropbox.com/s/i1a9wudi6znr01h/Captura%20de%20pantalla%202015-10-29%20a%20las%2012.42.21%20p.m..png?dl=0)
+![](https://www.dropbox.com/sh/61vrioc6v088gyh/AABwTkPAj9AeUAS7LazFABs2a?dl=0)
 
 **About the models of biological analysis:**
 
