@@ -16,7 +16,17 @@ There are two diferent aproximations for the study of a phenomenon: the Inductiv
 
 About the models of biological analysis:
 
-'Predictive theories that show significant degrees of generality in biology have tended to be based on dynamical properties of biological systems or derived from a logical calculus such as parsimony and its statistical extensions (Hennig, 1965; Felsenstein, 1988)[3][4]. The former category includes a family of **theories in population biology** (Levins and Lewontin, 1985) [5] (such as ecological theories based on predator–prey interactions), **evolutionary biology** (such as multilevel selection theory and game theory), and **neuroscience** (such as learning theories based on neural networks of Dayan and Abbott (2001)[6]). Theories that started out with a logical calculus include cladistics or phylogenetic systematics. Through likelihood-based extensions (Felsenstein, 1988)[7], phylogenetic systematics have become the standard technique for reconstructing the evolutionary history of life and other evolving systems, such as languages.'
+'Predictive theories that show significant degrees of generality in biology have tended to be based on dynamical properties of biological systems or derived from a logical calculus such as parsimony and its statistical extensions (Hennig, 1965; Felsenstein, 1988)[3][4]. The former category includes a family of **theories in population biology** (Levins and Lewontin, 1985)[5] (such as ecological theories based on predator–prey interactions), **evolutionary biology** (such as multilevel selection theory and game theory), and **neuroscience** (such as learning theories based on neural networks of Dayan and Abbott (2001)[6]). Theories that started out with a logical calculus include cladistics or phylogenetic systematics. Through likelihood-based extensions (Felsenstein, 1988)[7], phylogenetic systematics have become the standard technique for reconstructing the evolutionary history of life and other evolving systems, such as languages.'
+
+Scaling:
+'Despite the diversity and complexity of organisms, **key biological processes generate rates Y**, such as basal metabolic rate that scale as simple power laws, Y=Y0(M)exp.b, over many orders of magnitude in body mass M (Y0 is a normalization constant). The exponents b are often multiples of 1/4. These scaling laws underlie and constrain many organismal time scales (such as growth rates, gestation times, or lifespans) as well as trophic dynamics.'
+
+Gene regulatory networks:
+'This type of data has enabled conceptual theories that **link the structure of GRNs to patterns of phenotypic evolution**.'
+
+Neural networks:
+'There is great interest in how architectures of biological systems can be used to solve computational problems. Perhaps the most conspicuous architecture is the brain. In an influential paper, McCullough and Pitts (1943) suggested that the brain be thought of as a distributed computing network with neuronal nodes implementing a boolean logic. Hopfield (1982) neural network builds on this idea providing a simple model of memory by ‘‘training’’ the network to associate input patterns with output patterns using a learning process based on the minimization of an energy-like function'
+
 
 [1]Nagel, E., 1979. The Structure of Science: Problems in the Logic of Scientific
 Explanation. Hacket Publishing Company, Cambridge, USA.
