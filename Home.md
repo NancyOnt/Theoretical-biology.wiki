@@ -15,6 +15,7 @@ Note: in the way i understand, there are general variables that are relate as th
 
 [1]Nagel, E., 1979. The Structure of Science: Problems in the Logic of Scientific
 Explanation. Hacket Publishing Company, Cambridge, USA.
+
 [2]Laughlin, R., Pines, P., Schmalian, J., Stojkovic, B., Wolynes, P., 2000. The middle
 way. Proceedings of the National Academy of Sciences USA 97, 32–37.
 
