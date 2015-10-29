@@ -1,6 +1,6 @@
 Welcome to the Theoretical-biology wiki!
 
-**Krakauer 2011, "The challenges and scope of theoretical biology"**
+**Krakauer 2011, "The challenges and scope of theoretical biology"** **I**
 
 A B S T R A C T
 
@@ -16,6 +16,8 @@ A B S T R A C T
 1.- In the way i understand, there are general variables that are relate as the 'fundamentals' in a mechanism or a processes. And there are emergent propierties, that ones, the last comun.
 
 2.- There are two diferent aproximations for the study of a phenomenon: the Inductive-deductive and the deriving models through the constraining of a general theory or law of nature.
+
+![](https://www.dropbox.com/s/i1a9wudi6znr01h/Captura%20de%20pantalla%202015-10-29%20a%20las%2012.42.21%20p.m..png?dl=0)
 
 **About the models of biological analysis:**
 
