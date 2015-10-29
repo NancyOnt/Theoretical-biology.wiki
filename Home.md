@@ -17,8 +17,6 @@ A B S T R A C T
 
 2.- There are two diferent aproximations for the study of a phenomenon: the Inductive-deductive and the deriving models through the constraining of a general theory or law of nature.
 
-![](https://www.dropbox.com/sh/61vrioc6v088gyh/AABwTkPAj9AeUAS7LazFABs2a?dl=0)
-
 **About the models of biological analysis:**
 
 'Predictive theories that show significant degrees of generality in biology have tended to be based on dynamical properties of biological systems or derived from a logical calculus such as parsimony and its statistical extensions (Hennig, 1965; Felsenstein, 1988)[3][4]. The former category includes a family of **theories in population biology** (Levins and Lewontin, 1985)[5] (such as ecological theories based on predator–prey interactions), **evolutionary biology** (such as multilevel selection theory and game theory), and **neuroscience** (such as learning theories based on neural networks of Dayan and Abbott (2001)[6]). Theories that started out with a logical calculus include cladistics or phylogenetic systematics. Through likelihood-based extensions (Felsenstein, 1988)[7], phylogenetic systematics have become the standard technique for reconstructing the evolutionary history of life and other evolving systems, such as languages.'
