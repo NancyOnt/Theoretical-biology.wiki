@@ -11,7 +11,9 @@ A B S T R A C T
 'But even the most parsimonious statistical representations of data do not constitute theories. Before we can look for patterns, we often need to know what kinds of patterns to look for, which requires some fragments of theory to begin with. For the purpose of our argument, we consider an **explanatory theory to be a mechanistic-deductive model that applies in a large number of different situations**. We might call such a theory a quantitative law if it defines a core set of concepts expressed as universal conditionals from which testable predictions can derive (Nagel, 1979)[1]'
 'The progressive refinement of quantitative observables into a suite of **variables that are interrelated across temporal and spatial scales is one critical approach to theory building**. In a hierarchical refinement, the lowest levels are represented by the most general (sometimes considered as the fundamental) mechanisms and processes, whereas the highest levels refer to ‘‘emergent’’ properties of matter that require new forms of description and explanation (Laughlin et al., 2000)[2].'
 
-Note: in the way i understand, there are general variables that are relate as the 'fundamentals' in a mechanism or a processes. And there are emergent propierties, that ones, the last comun.
+Notes about emergent properties and the aproximations for the study of a phenomenon:
+
+In the way i understand, there are general variables that are relate as the 'fundamentals' in a mechanism or a processes. And there are emergent propierties, that ones, the last comun.
 
 There are two diferent aproximations for the study of a phenomenon: the Inductive-deductive and the deriving models through the constraining of a general theory or law of nature.
 
