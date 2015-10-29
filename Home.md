@@ -3,6 +3,7 @@ Welcome to the The-challenges-and-scope-of-theoretical-biology wiki!
 **Krakauer 2011, "The challenges and scope of theoretical biology"**
 
 A B S T R A C T
+
 'Scientific theories seek to provide simple explanations for significant empirical regularities based on fundamental physical and mechanistic constraints. Biological theories have rarely reached a level of generality and predictive power comparable to physical theories' . . . 'In this paper we explore the prospects for general theories in biology, and suggest that these take inspiration not only from physics, but also from the information sciences.'
 
 About what we can consider as a explanatory Theory:
@@ -28,28 +29,28 @@ About the models of biological analysis:
 'There is great interest in how architectures of biological systems can be used to solve computational problems. Perhaps the most conspicuous architecture is the brain. In an influential paper, McCullough and Pitts (1943)[8] suggested that the brain be thought of as a distributed computing network with neuronal nodes implementing a boolean logic. Hopfield (1982)[9] neural network builds on this idea providing a simple model of memory by ‘‘training’’ the network to associate input patterns with output patterns using a learning process based on the minimization of an energy-like function'
 
 
-[1]Nagel, E., 1979. The Structure of Science: Problems in the Logic of Scientific
+[1] Nagel, E., 1979. The Structure of Science: Problems in the Logic of Scientific
 Explanation. Hacket Publishing Company, Cambridge, USA.
 
-[2]Laughlin, R., Pines, P., Schmalian, J., Stojkovic, B., Wolynes, P., 2000. The middle
+[2] Laughlin, R., Pines, P., Schmalian, J., Stojkovic, B., Wolynes, P., 2000. The middle
 way. Proceedings of the National Academy of Sciences USA 97, 32–37.
 
-[3]Hennig, W., 1965. Phylogenetic systematics. Annual Review of Entomology 10, 97–116.
+[3] Hennig, W., 1965. Phylogenetic systematics. Annual Review of Entomology 10, 97–116.
 
-[4]Felsenstein, J., 1988. Phylogenies from molecular sequences: inference and
+[4] Felsenstein, J., 1988. Phylogenies from molecular sequences: inference and
 reliability. Annual Review of Genetics 22, 521–565.
 
-[5]Levins, R., Lewontin, R.C., 1985. The Dialectical Biologist. Harvard University Press,
+[5] Levins, R., Lewontin, R.C., 1985. The Dialectical Biologist. Harvard University Press,
 p. 303.
 
-[6]Dayan, P., Abbott, L., 2001. Theoretical Neuroscience: Computational and Mathe-
+[6] Dayan, P., Abbott, L., 2001. Theoretical Neuroscience: Computational and Mathe-
 matical Modeling of Neural Systems. The MIT Press, Cambridge, MA.
 
-[7]Felsenstein, J., 1988. Phylogenies from molecular sequences: inference and
+[7] Felsenstein, J., 1988. Phylogenies from molecular sequences: inference and
 reliability. Annual Review of Genetics 22, 521–565.
 
-[8]McCullough, W., Pitts, W., 1943. A logical calculus of ideas immanent in nervous
+[8] McCullough, W., Pitts, W., 1943. A logical calculus of ideas immanent in nervous
 tissue. Bulletin of Mathematical Biophysics 5, 115–133.
 
-[9]Hopfield, J., 1982. Neural networks and physical systems with emergent collective computational abilities. Proceedings of the National Academy of Sciences USA 79, 2554–2558.
+[9] Hopfield, J., 1982. Neural networks and physical systems with emergent collective computational abilities. Proceedings of the National Academy of Sciences USA 79, 2554–2558.
 
