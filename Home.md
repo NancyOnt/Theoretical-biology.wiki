@@ -1,4 +1,4 @@
-Welcome to the The-challenges-and-scope-of-theoretical-biology wiki!
+Welcome to the Theoretical-biology wiki!
 
 **Krakauer 2011, "The challenges and scope of theoretical biology"**
 
