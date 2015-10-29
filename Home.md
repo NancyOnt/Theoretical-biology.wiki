@@ -32,11 +32,12 @@ A B S T R A C T
 
 S U M M A R Y
 
-'These examples illustrate that the purpose of both theories and models is to provide unifying frameworks for measurable quantities, capable of generating explanatory and predictive statements about nature. In moving from scaling to GRNs and neural networks, we move from a data rich deductive framework to increasingly engineered models, which provide a proof of principle for developmental or neural function. These models conform to May’s (1973) biological model spectrum, ranging from pragmatic or tactical descriptions of specific systems through strategic models aiming to capture widespread regularities.
+'These examples illustrate that the purpose of both theories and models is to provide unifying frameworks for measurable quantities, capable of generating explanatory and predictive statements about nature. In moving from scaling to GRNs and neural networks, we move from a data rich deductive framework to increasingly engineered models, which provide a proof of principle for developmental or neural function. These models conform to May’s (1973) biological model spectrum, ranging from pragmatic or tactical descriptions of specific systems through strategic models aiming to capture widespread regularities.'
+
+'Theoretical biology has been mathematically somewhat more restricted, focusing largely on dynamics, stochastic processes (probabilistic models) and more recently, on discrete mathematics'
+
 [1] Nagel, E., 1979. The Structure of Science: Problems in the Logic of Scientific
 Explanation. Hacket Publishing Company, Cambridge, USA.'
-
-
 
 [2] Laughlin, R., Pines, P., Schmalian, J., Stojkovic, B., Wolynes, P., 2000. The middle
 way. Proceedings of the National Academy of Sciences USA 97, 32–37.
