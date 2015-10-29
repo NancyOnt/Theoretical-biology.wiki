@@ -73,5 +73,4 @@ MIT Press, Boston.
 
 [16] Bennett, C., 1988. Logical depth and physical complexity. The Universal Turing Machine A Half Century Survey, The Universal Turing Machine: A HalfCentury Survey. Springer.
 
-[17] Machta, J., 2006. Complexity, parallel computation and statistical physics. Com-
-plexity (New York) 5, 46–64.
+[17] Machta, J., 2006. Complexity, parallel computation and statistical physics. Complexity (New York) 5, 46–64.
